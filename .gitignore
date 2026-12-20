@@ -1,0 +1,13 @@
+#python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+#Virtual Environment
+.venv
+
+#secrets and local data
+.env
+data/
